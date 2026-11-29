@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/peafowl-dev/Peafowl/main/assets/brand/peafowl.svg" width="88" alt="Peafowl logo">
+  <img src="https://raw.githubusercontent.com/Coding-Hands/Peafowl/main/assets/brand/peafowl.svg" width="88" alt="Peafowl logo">
 </p>
 
 <h1 align="center">Peafowl sample workspace</h1>
 
 <p align="center">
-  A ready-to-run tour of <a href="https://github.com/peafowl-dev/Peafowl">Peafowl</a>, the local-first API client that keeps your collections in Git.
+  A ready-to-run tour of <a href="https://github.com/Coding-Hands/Peafowl">Peafowl</a>, the local-first API client that keeps your collections in Git.
 </p>
 
 Clone this repository in Peafowl and every request works straight away
@@ -14,12 +14,12 @@ Each request's **Docs** tab explains what it shows.
 
 ## Open it in Peafowl
 
-1. [Install Peafowl](https://github.com/peafowl-dev/Peafowl#install) and
+1. [Install Peafowl](https://github.com/Coding-Hands/Peafowl#install) and
    [Git](https://git-scm.com/).
 2. On the start screen, choose **Clone repository** and paste:
 
    ```text
-   https://github.com/peafowl-dev/sample-workspace.git
+   https://github.com/Coding-Hands/sample-workspace.git
    ```
 
 3. Select the **Public** environment in the top bar.
@@ -32,7 +32,7 @@ Each request's **Docs** tab explains what it shows.
 You can also clone it with Git and use **Open workspace**:
 
 ```sh
-git clone https://github.com/peafowl-dev/sample-workspace.git
+git clone https://github.com/Coding-Hands/sample-workspace.git
 ```
 
 ## Enter the secrets
@@ -97,7 +97,7 @@ sample-workspace/
 ```
 
 The format is documented in
-[Workspace format](https://github.com/peafowl-dev/Peafowl/blob/main/docs/workspace-format.md).
+[Workspace format](https://github.com/Coding-Hands/Peafowl/blob/main/docs/workspace-format.md).
 You can edit these files by hand, and **Reload** (`Ctrl+R`) picks up the
 changes.
 
@@ -108,9 +108,9 @@ down or rate-limits you, the other collections still work. Write requests
 to JSONPlaceholder and Petstore are fake or shared with everyone, so don't
 send anything private.
 
-Found a problem with the sample? [Open an issue](https://github.com/peafowl-dev/sample-workspace/issues).
+Found a problem with the sample? [Open an issue](https://github.com/Coding-Hands/sample-workspace/issues).
 Problems with the app itself go to the
-[Peafowl issue tracker](https://github.com/peafowl-dev/Peafowl/issues).
+[Peafowl issue tracker](https://github.com/Coding-Hands/Peafowl/issues).
 
 ## License
 
