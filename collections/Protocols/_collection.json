@@ -1,0 +1,7 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f20-71f2-95c5-045445731383",
+  "name": "Protocols",
+  "order": 4000,
+  "description": "GraphQL, WebSocket and server-sent events against public demo services."
+}

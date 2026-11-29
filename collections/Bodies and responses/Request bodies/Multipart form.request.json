@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f14-7dce-a836-74070caa963d",
+  "name": "Multipart form",
+  "order": 2000,
+  "description": "Text parts only, so it works everywhere. Add a **file** part from the Body tab to try uploads.",
+  "method": "POST",
+  "url": "{{baseUrl}}/anything",
+  "body": {
+    "type": "multipart",
+    "content": [
+      {
+        "key": "title",
+        "value": "Holiday photos"
+      },
+      {
+        "key": "tags",
+        "value": "beach,sunset"
+      }
+    ]
+  }
+}

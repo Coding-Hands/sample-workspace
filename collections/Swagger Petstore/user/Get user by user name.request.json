@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d6d-735a-82d0-398a2fc061e9",
+  "name": "Get user by user name.",
+  "order": 5000,
+  "description": "Get user by user name.\n\nGet user detail based on username.\n\nResponses:\n- `200` successful operation\n- `400` Invalid username supplied\n- `404` User not found\n- `default` Unexpected error\n\nOperation ID: `getUserByName`",
+  "method": "GET",
+  "url": "{{baseUrl}}/user/{{username}}",
+  "variables": [
+    {
+      "name": "username",
+      "value": ""
+    }
+  ],
+  "openapi": {
+    "operationId": "getUserByName",
+    "method": "get",
+    "path": "/user/{username}"
+  }
+}

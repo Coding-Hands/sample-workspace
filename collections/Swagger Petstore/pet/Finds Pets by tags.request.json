@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d56-705e-8131-becb57ac9829",
+  "name": "Finds Pets by tags.",
+  "order": 4000,
+  "description": "Finds Pets by tags.\n\nMultiple tags can be provided with comma separated strings. Use tag1, tag2, tag3 for testing.\n\nResponses:\n- `200` successful operation\n- `400` Invalid tag value\n- `default` Unexpected error\n\nOperation ID: `findPetsByTags`",
+  "method": "GET",
+  "url": "{{baseUrl}}/pet/findByTags?tags=",
+  "openapi": {
+    "operationId": "findPetsByTags",
+    "method": "get",
+    "path": "/pet/findByTags"
+  }
+}

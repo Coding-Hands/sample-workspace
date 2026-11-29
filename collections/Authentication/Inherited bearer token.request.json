@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f0b-713e-9a1d-c589ce790b4b",
+  "name": "Inherited bearer token",
+  "order": 1000,
+  "description": "Has no auth of its own, so it uses the collection's Bearer token. httpbin accepts any token.",
+  "method": "GET",
+  "url": "{{baseUrl}}/bearer",
+  "scripts": {
+    "postResponse": [
+      "test(\"Authenticated with the token from the environment\", () => {",
+      "  expect(res).to.have.status(200);",
+      "  expect(res.json().authenticated).to.equal(true);",
+      "});"
+    ]
+  }
+}

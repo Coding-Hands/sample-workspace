@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d61-7004-a668-b23daf43b600",
+  "name": "Place an order for a pet.",
+  "order": 2000,
+  "description": "Place an order for a pet.\n\nPlace a new order in the store.\n\nResponses:\n- `200` successful operation\n- `400` Invalid input\n- `422` Validation exception\n- `default` Unexpected error\n\nOperation ID: `placeOrder`",
+  "method": "POST",
+  "url": "{{baseUrl}}/store/order",
+  "body": {
+    "type": "json",
+    "content": {
+      "id": 10,
+      "petId": 198772,
+      "quantity": 7,
+      "shipDate": "2024-01-01T12:00:00Z",
+      "status": "approved",
+      "complete": true
+    }
+  },
+  "openapi": {
+    "operationId": "placeOrder",
+    "method": "post",
+    "path": "/store/order"
+  }
+}

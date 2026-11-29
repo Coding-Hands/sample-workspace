@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f0a-7b02-8e04-32804e6b7900",
+  "name": "Authentication",
+  "order": 2000,
+  "description": "Auth types, using [httpbin](https://httpbin.org) and the public [Duende IdentityServer demo](https://demo.duendesoftware.com).\n\nThis collection sets **Bearer** auth with `{{apiToken}}`; requests without their own auth inherit it.\n\nThe credentials are **secret environment variables**: enter them once in the *Public* environment (values are in the README). They're stored in your OS credential store and never written to the repository.",
+  "authentication": {
+    "type": "bearer",
+    "token": "{{apiToken}}"
+  },
+  "variables": [
+    {
+      "name": "baseUrl",
+      "value": "https://httpbin.org"
+    }
+  ]
+}

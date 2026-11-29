@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d63-76fa-91bf-524ed3d1068a",
+  "name": "Delete purchase order by identifier.",
+  "order": 4000,
+  "description": "Delete purchase order by identifier.\n\nFor valid response try integer IDs with value < 1000. Anything above 1000 or non-integers will generate API errors.\n\nResponses:\n- `200` order deleted\n- `400` Invalid ID supplied\n- `404` Order not found\n- `default` Unexpected error\n\nOperation ID: `deleteOrder`",
+  "method": "DELETE",
+  "url": "{{baseUrl}}/store/order/{{orderId}}",
+  "variables": [
+    {
+      "name": "orderId",
+      "value": ""
+    }
+  ],
+  "openapi": {
+    "operationId": "deleteOrder",
+    "method": "delete",
+    "path": "/store/order/{orderId}"
+  }
+}

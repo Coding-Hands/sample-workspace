@@ -1,0 +1,9 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f1a-7a48-8efe-0c8fcf62b02d",
+  "name": "Image (binary response)",
+  "order": 3000,
+  "description": "Binary bodies can't be shown as text: use **Save to file**.",
+  "method": "GET",
+  "url": "{{baseUrl}}/image/png"
+}

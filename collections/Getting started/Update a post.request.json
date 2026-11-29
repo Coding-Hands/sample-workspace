@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f06-75df-853e-555133a00604",
+  "name": "Update a post",
+  "order": 4000,
+  "description": "A PUT that replaces post 1.",
+  "method": "PUT",
+  "url": "{{baseUrl}}/posts/1",
+  "body": {
+    "type": "json",
+    "content": {
+      "id": 1,
+      "title": "Updated title",
+      "body": "Updated body",
+      "userId": 1
+    }
+  },
+  "scripts": {
+    "postResponse": [
+      "test(\"Status is 200\", () => {",
+      "  expect(res).to.have.status(200);",
+      "});"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d65-7356-8ea4-af87633c84ee",
+  "name": "user",
+  "order": 3000,
+  "description": "Operations about user"
+}

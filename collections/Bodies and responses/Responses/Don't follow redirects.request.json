@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f1d-7a09-a25b-7d76fb9e9f5f",
+  "name": "Don't follow redirects",
+  "order": 6000,
+  "description": "Redirect following is switched off in this request's **Settings** tab, so you see the 302 itself.",
+  "method": "GET",
+  "url": "{{baseUrl}}/redirect/1",
+  "scripts": {
+    "postResponse": [
+      "test(\"Got the redirect itself\", () => {",
+      "  expect(res).to.have.status(302);",
+      "  expect(res).to.have.header(\"location\");",
+      "});"
+    ]
+  },
+  "settings": {
+    "followRedirects": false
+  }
+}

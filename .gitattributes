@@ -1,0 +1,2 @@
+# API client files: always LF in the repository
+*.json text eol=lf

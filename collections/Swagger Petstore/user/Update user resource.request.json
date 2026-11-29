@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d6f-764f-a16d-e5a423682fc6",
+  "name": "Update user resource.",
+  "order": 6000,
+  "description": "Update user resource.\n\nThis can only be done by the logged in user.\n\nResponses:\n- `200` successful operation\n- `400` bad request\n- `404` user not found\n- `default` Unexpected error\n\nOperation ID: `updateUser`",
+  "method": "PUT",
+  "url": "{{baseUrl}}/user/{{username}}",
+  "body": {
+    "type": "json",
+    "content": {
+      "id": 10,
+      "username": "theUser",
+      "firstName": "John",
+      "lastName": "James",
+      "email": "john@email.com",
+      "password": "12345",
+      "phone": "12345",
+      "userStatus": 1
+    }
+  },
+  "variables": [
+    {
+      "name": "username",
+      "value": ""
+    }
+  ],
+  "openapi": {
+    "operationId": "updateUser",
+    "method": "put",
+    "path": "/user/{username}"
+  }
+}

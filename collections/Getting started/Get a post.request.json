@@ -1,0 +1,51 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f04-7596-9ab6-9791e93676da",
+  "name": "Get a post",
+  "order": 2000,
+  "description": "`{{postId}}` is a **request variable** (see the **Vars** tab). The saved example under this request shows the response it returns.",
+  "method": "GET",
+  "url": "{{baseUrl}}/posts/{{postId}}",
+  "examples": [
+    {
+      "name": "200 OK",
+      "summary": "The first post",
+      "response": {
+        "status": 200,
+        "statusText": "OK",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json; charset=utf-8"
+          }
+        ],
+        "body": {
+          "type": "json",
+          "content": {
+            "userId": 1,
+            "id": 1,
+            "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+            "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+          }
+        }
+      }
+    }
+  ],
+  "variables": [
+    {
+      "name": "postId",
+      "value": "1"
+    }
+  ],
+  "scripts": {
+    "postResponse": [
+      "test(\"Status is 200\", () => {",
+      "  expect(res).to.have.status(200);",
+      "});",
+      "",
+      "test(\"Has a title and a body\", () => {",
+      "  expect(res.json()).to.have.keys(\"userId\", \"id\", \"title\", \"body\");",
+      "});"
+    ]
+  }
+}

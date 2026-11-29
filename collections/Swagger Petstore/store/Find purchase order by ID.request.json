@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d62-738d-a7c0-7dc74d7122f1",
+  "name": "Find purchase order by ID.",
+  "order": 3000,
+  "description": "Find purchase order by ID.\n\nFor valid response try integer IDs with value <= 5 or > 10. Other values will generate exceptions.\n\nResponses:\n- `200` successful operation\n- `400` Invalid ID supplied\n- `404` Order not found\n- `default` Unexpected error\n\nOperation ID: `getOrderById`",
+  "method": "GET",
+  "url": "{{baseUrl}}/store/order/{{orderId}}",
+  "variables": [
+    {
+      "name": "orderId",
+      "value": ""
+    }
+  ],
+  "openapi": {
+    "operationId": "getOrderById",
+    "method": "get",
+    "path": "/store/order/{orderId}"
+  }
+}

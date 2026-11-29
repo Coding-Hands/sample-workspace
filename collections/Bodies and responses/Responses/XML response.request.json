@@ -1,0 +1,9 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f18-745d-9288-6db00f4a45fd",
+  "name": "XML response",
+  "order": 1000,
+  "description": "Pretty-printed and highlighted as XML.",
+  "method": "GET",
+  "url": "{{baseUrl}}/xml"
+}

@@ -1,0 +1,35 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d54-73de-9182-52fd493da6fe",
+  "name": "Add a new pet to the store.",
+  "order": 2000,
+  "description": "Add a new pet to the store.\n\nAdd a new pet to the store.\n\nResponses:\n- `200` Successful operation\n- `400` Invalid input\n- `422` Validation exception\n- `default` Unexpected error\n\nOperation ID: `addPet`",
+  "method": "POST",
+  "url": "{{baseUrl}}/pet",
+  "body": {
+    "type": "json",
+    "content": {
+      "id": 10,
+      "name": "doggie",
+      "category": {
+        "id": 1,
+        "name": "Dogs"
+      },
+      "photoUrls": [
+        "string"
+      ],
+      "tags": [
+        {
+          "id": 0,
+          "name": "string"
+        }
+      ],
+      "status": "available"
+    }
+  },
+  "openapi": {
+    "operationId": "addPet",
+    "method": "post",
+    "path": "/pet"
+  }
+}

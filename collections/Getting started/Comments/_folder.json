@@ -1,0 +1,13 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f08-7ea8-8b0f-e63679de0d5c",
+  "name": "Comments",
+  "order": 6000,
+  "description": "A **folder**. It sets the variable `{{postId}}` for every request inside it.",
+  "variables": [
+    {
+      "name": "postId",
+      "value": "3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f09-75b0-98be-8d398bd8ed32",
+  "name": "Comments on a post",
+  "order": 1000,
+  "description": "Uses `{{postId}}` from the folder. Open the **Vars** tab to see where each variable comes from.",
+  "method": "GET",
+  "url": "{{baseUrl}}/posts/{{postId}}/comments",
+  "scripts": {
+    "postResponse": [
+      "test(\"Every comment belongs to the post\", () => {",
+      "  res.json().forEach((c) => expect(String(c.postId)).to.equal(vars.get(\"postId\")));",
+      "});"
+    ]
+  }
+}

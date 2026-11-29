@@ -1,0 +1,7 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f12-7ef4-83a6-bb4f98550ca3",
+  "name": "Request bodies",
+  "order": 1000,
+  "description": "Compare what you send with what httpbin echoes back in `form`, `files`, `data` and `json`."
+}

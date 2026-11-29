@@ -1,0 +1,19 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f02-7e55-b32d-039bf0477789",
+  "name": "Getting started",
+  "order": 1000,
+  "description": "Basic requests against [JSONPlaceholder](https://jsonplaceholder.typicode.com), a free fake REST API.\n\n- `{{baseUrl}}` is a **collection variable** (open the collection settings to see it).\n- The `Accept` header is set once here and **inherited** by every request inside.\n- Writes (POST, PUT, DELETE) are simulated: the API answers as if they worked, but nothing is stored.",
+  "headers": [
+    {
+      "key": "Accept",
+      "value": "application/json"
+    }
+  ],
+  "variables": [
+    {
+      "name": "baseUrl",
+      "value": "https://jsonplaceholder.typicode.com"
+    }
+  ]
+}

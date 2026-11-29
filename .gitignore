@@ -1,0 +1,2 @@
+# Per-user environment overrides (never commit)
+*.local.json

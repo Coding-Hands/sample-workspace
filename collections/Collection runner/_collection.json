@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f24-7a33-99eb-971bff7dc91a",
+  "name": "Collection runner",
+  "order": 5000,
+  "description": "Right-click this collection and choose **Run…**.\n\n- Run it once to use the default values below, or\n- pick `data/posts.csv` as the **data file** to run once per row: each column (`title`, `body`, `userId`) becomes a variable that overrides the defaults.\n\nExport the results as JUnit XML for a CI dashboard.",
+  "variables": [
+    {
+      "name": "baseUrl",
+      "value": "https://jsonplaceholder.typicode.com"
+    },
+    {
+      "name": "title",
+      "value": "Default title"
+    },
+    {
+      "name": "body",
+      "value": "Default body"
+    },
+    {
+      "name": "userId",
+      "value": "1"
+    }
+  ]
+}

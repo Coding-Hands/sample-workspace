@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f25-76a9-8768-c0be7cb08915",
+  "name": "Check the author exists",
+  "order": 1000,
+  "description": "Looks up the user from the current data row.",
+  "method": "GET",
+  "url": "{{baseUrl}}/users/{{userId}}",
+  "scripts": {
+    "postResponse": [
+      "test(\"User \" + vars.get(\"userId\") + \" exists\", () => {",
+      "  expect(res).to.have.status(200);",
+      "  expect(res.json().name).to.be.a(\"string\");",
+      "});"
+    ]
+  }
+}

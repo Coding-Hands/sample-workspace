@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f0d-7b1e-b5fd-962f507246e9",
+  "name": "API key in the query string",
+  "order": 3000,
+  "description": "API key auth sent as the `api_key` query parameter. httpbin's `/anything` echoes the request back.",
+  "method": "GET",
+  "url": "{{baseUrl}}/anything",
+  "authentication": {
+    "type": "apiKey",
+    "key": "api_key",
+    "value": "{{apiToken}}",
+    "in": "query"
+  },
+  "scripts": {
+    "postResponse": [
+      "test(\"The key arrived as a query parameter\", () => {",
+      "  expect(res.json().args).to.have.property(\"api_key\");",
+      "});"
+    ]
+  }
+}

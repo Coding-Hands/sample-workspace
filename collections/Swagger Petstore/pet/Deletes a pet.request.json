@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d5b-7079-af41-8c964f45eb91",
+  "name": "Deletes a pet.",
+  "order": 7000,
+  "description": "Deletes a pet.\n\nDelete a pet.\n\nResponses:\n- `200` Pet deleted\n- `400` Invalid pet value\n- `default` Unexpected error\n\nOperation ID: `deletePet`",
+  "method": "DELETE",
+  "url": "{{baseUrl}}/pet/{{petId}}",
+  "headers": [
+    {
+      "key": "api_key",
+      "value": "",
+      "enabled": false
+    }
+  ],
+  "variables": [
+    {
+      "name": "petId",
+      "value": ""
+    }
+  ],
+  "openapi": {
+    "operationId": "deletePet",
+    "method": "delete",
+    "path": "/pet/{petId}"
+  }
+}

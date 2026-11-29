@@ -1,0 +1,16 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f07-7455-badc-896cca7b3bfc",
+  "name": "Delete a post",
+  "order": 5000,
+  "description": "A DELETE. JSONPlaceholder answers 200 with an empty object.",
+  "method": "DELETE",
+  "url": "{{baseUrl}}/posts/1",
+  "scripts": {
+    "postResponse": [
+      "test(\"Status is 200\", () => {",
+      "  expect(res).to.have.status(200);",
+      "});"
+    ]
+  }
+}

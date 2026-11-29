@@ -1,0 +1,12 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f16-7680-b0ed-2f58472fb559",
+  "name": "Plain text body",
+  "order": 4000,
+  "method": "POST",
+  "url": "{{baseUrl}}/anything",
+  "body": {
+    "type": "text",
+    "content": "Hello, {{httpbinUser}}! Variables work in text bodies too."
+  }
+}

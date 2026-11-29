@@ -1,0 +1,9 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f1b-7839-8a49-6b506d5f6f02",
+  "name": "Set cookies",
+  "order": 4000,
+  "description": "httpbin sets two cookies and redirects to `/cookies`. Open the **Cookies** tab.",
+  "method": "GET",
+  "url": "{{baseUrl}}/cookies/set?flavour=chocolate&theme=dark"
+}

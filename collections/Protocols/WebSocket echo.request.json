@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f22-7430-bd68-0eddf1f9cc2a",
+  "name": "WebSocket echo",
+  "order": 2000,
+  "description": "A **WebSocket** request. Press **Connect**, then **Send message**: [echo.websocket.org](https://echo.websocket.org) sends every message back.",
+  "protocol": "websocket",
+  "method": "GET",
+  "url": "wss://echo.websocket.org",
+  "body": {
+    "type": "json",
+    "content": {
+      "hello": "Peafowl",
+      "from": "{{httpbinUser}}"
+    }
+  }
+}

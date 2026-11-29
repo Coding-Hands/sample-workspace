@@ -1,0 +1,19 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f0e-751c-9227-5c2dc475171b",
+  "name": "No auth",
+  "order": 4000,
+  "description": "Auth type **No auth** stops inheritance, so no `Authorization` header is sent.",
+  "method": "GET",
+  "url": "{{baseUrl}}/headers",
+  "authentication": {
+    "type": "none"
+  },
+  "scripts": {
+    "postResponse": [
+      "test(\"No Authorization header was sent\", () => {",
+      "  expect(res.json().headers).to.not.have.property(\"Authorization\");",
+      "});"
+    ]
+  }
+}

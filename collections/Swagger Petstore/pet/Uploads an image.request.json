@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d5c-72a6-b137-203cdf347240",
+  "name": "Uploads an image.",
+  "order": 8000,
+  "description": "Uploads an image.\n\nUpload image of the pet.\n\nOptional query parameters: `additionalMetadata`.\n\nResponses:\n- `200` successful operation\n- `400` No file uploaded\n- `404` Pet not found\n- `default` Unexpected error\n\nOperation ID: `uploadFile`",
+  "method": "POST",
+  "url": "{{baseUrl}}/pet/{{petId}}/uploadImage",
+  "body": {
+    "type": "binary",
+    "file": null
+  },
+  "variables": [
+    {
+      "name": "petId",
+      "value": ""
+    }
+  ],
+  "openapi": {
+    "operationId": "uploadFile",
+    "method": "post",
+    "path": "/pet/{petId}/uploadImage"
+  }
+}

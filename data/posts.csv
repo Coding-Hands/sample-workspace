@@ -1,0 +1,4 @@
+title,body,userId
+First post,Written by the collection runner,1
+"Second post, with a comma",CSV quoting works,2
+Third post,One request per row,3

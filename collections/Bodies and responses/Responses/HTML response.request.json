@@ -1,0 +1,9 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f19-79e5-bd32-b8f1affe050f",
+  "name": "HTML response",
+  "order": 2000,
+  "description": "Shown as highlighted HTML source.",
+  "method": "GET",
+  "url": "{{baseUrl}}/html"
+}

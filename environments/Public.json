@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f01-7691-88c4-45a0651af538",
+  "name": "Public",
+  "variables": [
+    {
+      "name": "userId",
+      "value": "1"
+    },
+    {
+      "name": "httpbinUser",
+      "value": "peafowl"
+    },
+    {
+      "name": "httpbinPassword",
+      "secret": true
+    },
+    {
+      "name": "apiToken",
+      "secret": true
+    },
+    {
+      "name": "oauthClientSecret",
+      "secret": true
+    }
+  ]
+}

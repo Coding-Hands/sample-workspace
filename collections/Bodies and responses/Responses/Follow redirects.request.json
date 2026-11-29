@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f1c-7443-9337-6ac20b05e7e0",
+  "name": "Follow redirects",
+  "order": 5000,
+  "description": "Three redirects in a row, followed automatically (up to 10).",
+  "method": "GET",
+  "url": "{{baseUrl}}/redirect/3",
+  "scripts": {
+    "postResponse": [
+      "test(\"Ended up at /get\", () => {",
+      "  expect(res).to.have.status(200);",
+      "  expect(res.json().url).to.match(/\\/get$/);",
+      "});"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d52-73c8-9627-b2ec9cde0f57",
+  "name": "Update an existing pet.",
+  "order": 1000,
+  "description": "Update an existing pet.\n\nUpdate an existing pet by Id.\n\nResponses:\n- `200` Successful operation\n- `400` Invalid ID supplied\n- `404` Pet not found\n- `422` Validation exception\n- `default` Unexpected error\n\nOperation ID: `updatePet`",
+  "method": "PUT",
+  "url": "{{baseUrl}}/pet",
+  "body": {
+    "type": "json",
+    "content": {
+      "id": 10,
+      "name": "doggie",
+      "category": {
+        "id": 1,
+        "name": "Dogs"
+      },
+      "photoUrls": [
+        "string"
+      ],
+      "tags": [
+        {
+          "id": 0,
+          "name": "string"
+        }
+      ],
+      "status": "available"
+    }
+  },
+  "openapi": {
+    "operationId": "updatePet",
+    "method": "put",
+    "path": "/pet"
+  }
+}

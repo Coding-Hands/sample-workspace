@@ -1,0 +1,16 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f10-7aea-9174-c20600c38921",
+  "name": "Call a protected API",
+  "order": 1000,
+  "description": "Inherits OAuth 2.0 from the folder. Returns the claims in the access token.",
+  "method": "GET",
+  "url": "https://demo.duendesoftware.com/api/test",
+  "scripts": {
+    "postResponse": [
+      "test(\"Token accepted\", () => {",
+      "  expect(res).to.have.status(200);",
+      "});"
+    ]
+  }
+}

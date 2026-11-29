@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d69-72b9-ab1f-c195caa652d4",
+  "name": "Creates list of users with given input array.",
+  "order": 2000,
+  "description": "Creates list of users with given input array.\n\nCreates list of users with given input array.\n\nResponses:\n- `200` Successful operation\n- `default` Unexpected error\n\nOperation ID: `createUsersWithListInput`",
+  "method": "POST",
+  "url": "{{baseUrl}}/user/createWithList",
+  "body": {
+    "type": "json",
+    "content": [
+      {
+        "id": 10,
+        "username": "theUser",
+        "firstName": "John",
+        "lastName": "James",
+        "email": "john@email.com",
+        "password": "12345",
+        "phone": "12345",
+        "userStatus": 1
+      }
+    ]
+  },
+  "openapi": {
+    "operationId": "createUsersWithListInput",
+    "method": "post",
+    "path": "/user/createWithList"
+  }
+}

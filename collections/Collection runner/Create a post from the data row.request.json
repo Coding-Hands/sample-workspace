@@ -1,0 +1,28 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f26-70e3-97c5-23a2532247a8",
+  "name": "Create a post from the data row",
+  "order": 2000,
+  "description": "Sends the row's `title` and `body`. The test checks the API echoed them back.",
+  "method": "POST",
+  "url": "{{baseUrl}}/posts",
+  "body": {
+    "type": "json",
+    "content": {
+      "title": "{{title}}",
+      "body": "{{body}}",
+      "userId": "{{userId}}"
+    }
+  },
+  "scripts": {
+    "postResponse": [
+      "test(\"Created\", () => {",
+      "  expect(res).to.have.status(201);",
+      "});",
+      "",
+      "test(\"Title matches iteration \" + info.iteration, () => {",
+      "  expect(res.json().title).to.equal(vars.get(\"title\"));",
+      "});"
+    ]
+  }
+}

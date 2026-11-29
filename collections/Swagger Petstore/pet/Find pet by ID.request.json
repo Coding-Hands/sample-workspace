@@ -1,0 +1,26 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d58-75b2-ab90-9e2fe36d3dad",
+  "name": "Find pet by ID.",
+  "order": 5000,
+  "description": "Find pet by ID.\n\nReturns a single pet.\n\nResponses:\n- `200` successful operation\n- `400` Invalid ID supplied\n- `404` Pet not found\n- `default` Unexpected error\n\nOperation ID: `getPetById`",
+  "method": "GET",
+  "url": "{{baseUrl}}/pet/{{petId}}",
+  "authentication": {
+    "type": "apiKey",
+    "key": "api_key",
+    "value": "{{api_key}}",
+    "in": "header"
+  },
+  "variables": [
+    {
+      "name": "petId",
+      "value": ""
+    }
+  ],
+  "openapi": {
+    "operationId": "getPetById",
+    "method": "get",
+    "path": "/pet/{petId}"
+  }
+}

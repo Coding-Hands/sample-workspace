@@ -1,0 +1,13 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f11-7eb0-948f-551adc84e949",
+  "name": "Bodies and responses",
+  "order": 3000,
+  "description": "Every body type, and the kinds of responses Peafowl can show. Uses [httpbin](https://httpbin.org): `/anything` echoes back whatever you send.",
+  "variables": [
+    {
+      "name": "baseUrl",
+      "value": "https://httpbin.org"
+    }
+  ]
+}

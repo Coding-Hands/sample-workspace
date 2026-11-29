@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d59-763d-b24f-10b354abc4c9",
+  "name": "Updates a pet in the store with form data.",
+  "order": 6000,
+  "description": "Updates a pet in the store with form data.\n\nUpdates a pet resource based on the form data.\n\nOptional query parameters: `name`, `status`.\n\nResponses:\n- `200` successful operation\n- `400` Invalid input\n- `default` Unexpected error\n\nOperation ID: `updatePetWithForm`",
+  "method": "POST",
+  "url": "{{baseUrl}}/pet/{{petId}}",
+  "variables": [
+    {
+      "name": "petId",
+      "value": ""
+    }
+  ],
+  "openapi": {
+    "operationId": "updatePetWithForm",
+    "method": "post",
+    "path": "/pet/{petId}"
+  }
+}

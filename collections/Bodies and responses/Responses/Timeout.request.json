@@ -1,0 +1,12 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f1e-73a2-8777-a23da20cd37a",
+  "name": "Timeout",
+  "order": 7000,
+  "description": "The server waits 5 seconds, but this request's timeout is 2 seconds (**Settings** tab), so it fails with a timeout error. It fails on purpose, so a run of this collection shows one failure.",
+  "method": "GET",
+  "url": "{{baseUrl}}/delay/5",
+  "settings": {
+    "timeoutMs": 2000
+  }
+}

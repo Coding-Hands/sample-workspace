@@ -1,0 +1,7 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f17-7c40-a290-4822778939ed",
+  "name": "Responses",
+  "order": 2000,
+  "description": "Different response types. Look at the **Headers**, **Cookies** and **Timing** tabs as well as the body."
+}

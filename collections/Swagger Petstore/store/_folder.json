@@ -1,0 +1,7 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d5d-7540-92a4-6ba21da3635f",
+  "name": "store",
+  "order": 2000,
+  "description": "Access to Petstore orders"
+}

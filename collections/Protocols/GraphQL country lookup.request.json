@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f21-773c-aee4-615626e80adf",
+  "name": "GraphQL country lookup",
+  "order": 1000,
+  "description": "A **GraphQL** body: the query and its variables are edited separately. Change `{{countryCode}}` in the **Vars** tab. Uses the public [Countries API](https://countries.trevorblades.com).",
+  "method": "POST",
+  "url": "https://countries.trevorblades.com/",
+  "body": {
+    "type": "graphql",
+    "query": "query Country($code: ID!) {\n  country(code: $code) {\n    name\n    capital\n    currency\n    emoji\n    languages {\n      name\n    }\n  }\n}",
+    "variables": {
+      "code": "{{countryCode}}"
+    }
+  },
+  "variables": [
+    {
+      "name": "countryCode",
+      "value": "JP"
+    }
+  ],
+  "scripts": {
+    "postResponse": [
+      "test(\"Found the country\", () => {",
+      "  expect(res.json().data.country.name).to.be.a(\"string\");",
+      "});"
+    ]
+  }
+}

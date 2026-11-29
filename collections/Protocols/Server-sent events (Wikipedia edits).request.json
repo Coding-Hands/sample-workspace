@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f23-7a35-9402-e0b09eaf869e",
+  "name": "Server-sent events (Wikipedia edits)",
+  "order": 3000,
+  "description": "A live **event stream** of edits across Wikimedia sites. Events appear as they arrive; press **Stop** when you've seen enough, then open the **Events** tab. The stream never ends, so the collection runner reports it as timed out: send it from the request view instead.",
+  "method": "GET",
+  "url": "https://stream.wikimedia.org/v2/stream/recentchange",
+  "headers": [
+    {
+      "key": "Accept",
+      "value": "text/event-stream"
+    },
+    {
+      "key": "User-Agent",
+      "value": "Peafowl sample workspace (https://github.com/peafowl-dev/sample-workspace)"
+    }
+  ],
+  "settings": {
+    "timeoutMs": 15000
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f13-77bf-8e34-41ab3bbaf37c",
+  "name": "URL-encoded form",
+  "order": 1000,
+  "description": "Switched-off fields (here `debug`) aren't sent.",
+  "method": "POST",
+  "url": "{{baseUrl}}/anything",
+  "body": {
+    "type": "formUrlEncoded",
+    "content": [
+      {
+        "key": "name",
+        "value": "Peafowl"
+      },
+      {
+        "key": "colour",
+        "value": "blue"
+      },
+      {
+        "key": "debug",
+        "value": "true",
+        "enabled": false
+      }
+    ]
+  },
+  "scripts": {
+    "postResponse": [
+      "test(\"Only enabled fields were sent\", () => {",
+      "  expect(res.json().form).to.eql({ name: \"Peafowl\", colour: \"blue\" });",
+      "});"
+    ]
+  }
+}

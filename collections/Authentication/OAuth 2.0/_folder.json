@@ -1,0 +1,16 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f0f-7796-8fad-05a5a8a98e35",
+  "name": "OAuth 2.0",
+  "order": 5000,
+  "description": "This folder uses **OAuth 2.0 client credentials** against the Duende demo server. Peafowl fetches a token when needed and refreshes it automatically. Tokens are never written to the workspace.",
+  "authentication": {
+    "type": "oauth2",
+    "grantType": "clientCredentials",
+    "tokenUrl": "https://demo.duendesoftware.com/connect/token",
+    "clientId": "m2m",
+    "clientSecret": "{{oauthClientSecret}}",
+    "scope": "api",
+    "usePkce": true
+  }
+}

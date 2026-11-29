@@ -1,0 +1,28 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d50-77a7-ae43-165922d87957",
+  "name": "Swagger Petstore",
+  "order": 6000,
+  "description": "**Imported from OpenAPI** with the Import button; the spec copy is in `openapi/openapi.json`. Right-click this collection and choose **Check OpenAPI spec for changes…** to compare it with the live spec. `{{api_key}}` is the demo key the Petstore server accepts.\n\n---\n\nThis is a sample Pet Store Server based on the OpenAPI 3.0 specification.  You can find out more about\nSwagger at [https://swagger.io](https://swagger.io). In the third iteration of the pet store, we've switched to the design first approach!\nYou can now help us improve the API whether it's by making changes to the definition itself or to the code.\nThat way, with time, we can improve the API in general, and expose some of the new features in OAS3.\n\nSome useful links:\n- [The Pet Store repository](https://github.com/swagger-api/swagger-petstore)\n- [The source API definition for the Pet Store](https://github.com/swagger-api/swagger-petstore/blob/master/src/main/resources/openapi.yaml)",
+  "variables": [
+    {
+      "name": "baseUrl",
+      "value": "https://petstore3.swagger.io/api/v3"
+    },
+    {
+      "name": "api_key",
+      "value": "special-key"
+    }
+  ],
+  "openapi": {
+    "title": "Swagger Petstore - OpenAPI 3.0",
+    "version": "1.0.27",
+    "specVersion": "3.0.4",
+    "source": {
+      "url": "https://petstore3.swagger.io/api/v3/openapi.json"
+    },
+    "sha256": "00441c05add60f28da55eb4563d3fb6bbda364ba8eb7b381e2e2c98613005c82",
+    "importedAt": "2026-11-29T06:03:18.385Z",
+    "copy": "openapi/openapi.json"
+  }
+}

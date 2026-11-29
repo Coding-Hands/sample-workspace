@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d6a-777c-93ec-0bcd4a050709",
+  "name": "Logs user into the system.",
+  "order": 3000,
+  "description": "Logs user into the system.\n\nLog into the system.\n\nOptional query parameters: `username`, `password`.\n\nResponses:\n- `200` successful operation\n- `400` Invalid username/password supplied\n- `default` Unexpected error\n\nOperation ID: `loginUser`",
+  "method": "GET",
+  "url": "{{baseUrl}}/user/login",
+  "openapi": {
+    "operationId": "loginUser",
+    "method": "get",
+    "path": "/user/login"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d55-7191-b62c-8785b33974a5",
+  "name": "Finds Pets by status.",
+  "order": 3000,
+  "description": "Finds Pets by status.\n\nMultiple status values can be provided with comma separated strings.\n\nResponses:\n- `200` successful operation\n- `400` Invalid status value\n- `default` Unexpected error\n\nOperation ID: `findPetsByStatus`",
+  "method": "GET",
+  "url": "{{baseUrl}}/pet/findByStatus?status=available",
+  "openapi": {
+    "operationId": "findPetsByStatus",
+    "method": "get",
+    "path": "/pet/findByStatus"
+  }
+}

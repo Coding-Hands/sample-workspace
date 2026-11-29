@@ -1,0 +1,23 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f03-7bfd-a9a4-e898917ca5fb",
+  "name": "List posts",
+  "order": 1000,
+  "description": "A GET with query parameters. Open the **Params** tab: it stays in sync with the URL.\n\n`{{userId}}` comes from the selected environment.",
+  "method": "GET",
+  "url": "{{baseUrl}}/posts?userId={{userId}}&_limit=5",
+  "scripts": {
+    "postResponse": [
+      "test(\"Status is 200\", () => {",
+      "  expect(res).to.have.status(200);",
+      "});",
+      "",
+      "test(\"Returns at most 5 posts by the selected user\", () => {",
+      "  const posts = res.json();",
+      "  expect(posts).to.be.an(\"array\");",
+      "  expect(posts.length).to.be.within(1, 5);",
+      "  posts.forEach((p) => expect(String(p.userId)).to.equal(vars.get(\"userId\")));",
+      "});"
+    ]
+  }
+}

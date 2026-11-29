@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d71-778a-8be1-b6b21b898873",
+  "name": "Delete user resource.",
+  "order": 7000,
+  "description": "Delete user resource.\n\nThis can only be done by the logged in user.\n\nResponses:\n- `200` User deleted\n- `400` Invalid username supplied\n- `404` User not found\n- `default` Unexpected error\n\nOperation ID: `deleteUser`",
+  "method": "DELETE",
+  "url": "{{baseUrl}}/user/{{username}}",
+  "variables": [
+    {
+      "name": "username",
+      "value": ""
+    }
+  ],
+  "openapi": {
+    "operationId": "deleteUser",
+    "method": "delete",
+    "path": "/user/{username}"
+  }
+}

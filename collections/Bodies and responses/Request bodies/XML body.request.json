@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f15-70a4-86bd-4d34fdb06b6a",
+  "name": "XML body",
+  "order": 3000,
+  "method": "POST",
+  "url": "{{baseUrl}}/anything",
+  "headers": [
+    {
+      "key": "Content-Type",
+      "value": "application/xml"
+    }
+  ],
+  "body": {
+    "type": "xml",
+    "content": "<order>\n  <id>42</id>\n  <item>Coffee</item>\n</order>"
+  }
+}

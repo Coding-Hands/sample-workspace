@@ -1,0 +1,16 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f1f-7545-bc30-90d6e88cc351",
+  "name": "404 Not Found",
+  "order": 8000,
+  "description": "Error statuses are responses like any other; this test expects the 404.",
+  "method": "GET",
+  "url": "{{baseUrl}}/status/404",
+  "scripts": {
+    "postResponse": [
+      "test(\"Status is 404\", () => {",
+      "  expect(res).to.have.status(404);",
+      "});"
+    ]
+  }
+}

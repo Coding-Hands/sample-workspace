@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d6b-775f-a9b3-a590ff0dafbd",
+  "name": "Logs out current logged in user session.",
+  "order": 4000,
+  "description": "Logs out current logged in user session.\n\nLog user out of the system.\n\nResponses:\n- `200` successful operation\n- `default` Unexpected error\n\nOperation ID: `logoutUser`",
+  "method": "GET",
+  "url": "{{baseUrl}}/user/logout",
+  "openapi": {
+    "operationId": "logoutUser",
+    "method": "get",
+    "path": "/user/logout"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f05-7490-948f-9e5cef3af8c3",
+  "name": "Create a post",
+  "order": 3000,
+  "description": "A POST with a JSON body. The **pre-request script** sets `{{createdAt}}`, which is used in the body; the **post-response script** saves the new ID as `{{newPostId}}` for later requests.",
+  "method": "POST",
+  "url": "{{baseUrl}}/posts",
+  "body": {
+    "type": "json",
+    "content": {
+      "title": "Hello from Peafowl",
+      "body": "Sent at {{createdAt}}",
+      "userId": 1
+    }
+  },
+  "examples": [
+    {
+      "name": "201 Created",
+      "response": {
+        "status": 201,
+        "statusText": "Created",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json; charset=utf-8"
+          },
+          {
+            "key": "Location",
+            "value": "https://jsonplaceholder.typicode.com/posts/101"
+          }
+        ],
+        "body": {
+          "type": "json",
+          "content": {
+            "title": "Hello from Peafowl",
+            "body": "Sent at 2026-11-29T06:00:00.000Z",
+            "userId": 1,
+            "id": 101
+          }
+        }
+      }
+    }
+  ],
+  "scripts": {
+    "preRequest": [
+      "vars.set(\"createdAt\", new Date().toISOString());"
+    ],
+    "postResponse": [
+      "test(\"Status is 201 Created\", () => {",
+      "  expect(res).to.have.status(201);",
+      "});",
+      "",
+      "test(\"Echoes the title back\", () => {",
+      "  expect(res.json().title).to.equal(\"Hello from Peafowl\");",
+      "});",
+      "",
+      "vars.set(\"newPostId\", res.json().id);",
+      "console.log(\"New post ID:\", res.json().id);"
+    ]
+  }
+}

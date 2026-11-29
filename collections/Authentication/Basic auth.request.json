@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e3-8f0c-7de9-99aa-c1c5f7883b5b",
+  "name": "Basic auth",
+  "order": 2000,
+  "description": "Basic auth with `{{httpbinUser}}` and the secret `{{httpbinPassword}}`. httpbin checks them against the values in the URL path.",
+  "method": "GET",
+  "url": "{{baseUrl}}/basic-auth/{{httpbinUser}}/{{httpbinPassword}}",
+  "authentication": {
+    "type": "basic",
+    "username": "{{httpbinUser}}",
+    "password": "{{httpbinPassword}}"
+  },
+  "scripts": {
+    "postResponse": [
+      "test(\"Logged in\", () => {",
+      "  expect(res).to.have.status(200);",
+      "  expect(res.json().user).to.equal(vars.get(\"httpbinUser\"));",
+      "});"
+    ]
+  }
+}

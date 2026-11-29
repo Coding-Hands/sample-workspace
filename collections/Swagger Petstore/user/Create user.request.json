@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "id": "01a225e8-8d67-750b-b307-636bdd1dba27",
+  "name": "Create user.",
+  "order": 1000,
+  "description": "Create user.\n\nThis can only be done by the logged in user.\n\nResponses:\n- `200` successful operation\n- `default` Unexpected error\n\nOperation ID: `createUser`",
+  "method": "POST",
+  "url": "{{baseUrl}}/user",
+  "body": {
+    "type": "json",
+    "content": {
+      "id": 10,
+      "username": "theUser",
+      "firstName": "John",
+      "lastName": "James",
+      "email": "john@email.com",
+      "password": "12345",
+      "phone": "12345",
+      "userStatus": 1
+    }
+  },
+  "openapi": {
+    "operationId": "createUser",
+    "method": "post",
+    "path": "/user"
+  }
+}
