@@ -5,7 +5,7 @@
   "order": 1000,
   "description": "Update an existing pet.\n\nUpdate an existing pet by Id.\n\nResponses:\n- `200` Successful operation\n- `400` Invalid ID supplied\n- `404` Pet not found\n- `422` Validation exception\n- `default` Unexpected error\n\nOperation ID: `updatePet`",
   "method": "PUT",
-  "url": "{{baseUrl}}/pet",
+  "url": "{{baseUrl}}/petTest1",
   "body": {
     "type": "json",
     "content": {
