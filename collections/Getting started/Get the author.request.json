@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "01a2261a-7d80-7589-ae79-2be2ba9b53fd",
+  "name": "Get the author",
+  "order": 7000,
+  "description": "Added on the `try-a-change` branch. Looks up the user `{{userId}}` from the environment.",
+  "method": "GET",
+  "url": "{{baseUrl}}/users/{{userId}}",
+  "scripts": {
+    "postResponse": [
+      "test(\"Has a name and an email\", () => {",
+      "  expect(res.json()).to.have.property(\"name\");",
+      "  expect(res.json()).to.have.property(\"email\");",
+      "});"
+    ]
+  }
+}

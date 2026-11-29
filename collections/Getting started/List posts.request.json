@@ -5,17 +5,17 @@
   "order": 1000,
   "description": "A GET with query parameters. Open the **Params** tab: it stays in sync with the URL.\n\n`{{userId}}` comes from the selected environment.",
   "method": "GET",
-  "url": "{{baseUrl}}/posts?userId={{userId}}&_limit=5",
+  "url": "{{baseUrl}}/posts?userId={{userId}}&_limit=10",
   "scripts": {
     "postResponse": [
       "test(\"Status is 200\", () => {",
       "  expect(res).to.have.status(200);",
       "});",
       "",
-      "test(\"Returns at most 5 posts by the selected user\", () => {",
+      "test(\"Returns at most 10 posts by the selected user\", () => {",
       "  const posts = res.json();",
       "  expect(posts).to.be.an(\"array\");",
-      "  expect(posts.length).to.be.within(1, 5);",
+      "  expect(posts.length).to.be.within(1, 10);",
       "  posts.forEach((p) => expect(String(p.userId)).to.equal(vars.get(\"userId\")));",
       "});"
     ]
